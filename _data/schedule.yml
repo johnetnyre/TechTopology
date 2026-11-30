@@ -118,9 +118,9 @@ lightning_sessions:
 
       - speaker: "Fraser Binns"
         title: "Conway Tangle Detection"
-
-      - speaker: "Fang-Rong Zhan"
-        title: "Khovanov homology cannot see rim surgery"  
+        
+      - speaker: "Adithyan Pandikkadan"
+        title: "Transverse Invariants in Cyclic Branched Covers"
 
       - speaker: "Michele Capovilla-Searle"
         title: "The fractional Dehn twist coefficient of 4-braids"
@@ -148,8 +148,8 @@ lightning_sessions:
       - speaker: "Matthew Elpers"
         title: "Heegaard Floer homology detects certain cohomology T^3"  
 
-      - speaker: "Adithyan Pandikkadan"
-        title: "Transverse Invariants in Cyclic Branched Covers"
+      - speaker: "Fang-Rong Zhan"
+        title: "Insensitivity of Khovanov homology under rim surgery and local annulus replacements"    
 
       - speaker: "Rakhal Chandran Baburam"
         title: "Generalized Quasi-Alternating Links and 3-Manifolds without Anosov Flows"  
