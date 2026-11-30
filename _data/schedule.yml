@@ -60,7 +60,7 @@ days:
 
       - time: "2:00-2:50"
         type: "talk"
-        speaker: "Isabella Kahn"
+        speaker: "Isabella Khan"
         title: "TBA"
 
       - time: "2:50-4:10"
