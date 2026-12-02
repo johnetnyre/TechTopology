@@ -11,7 +11,7 @@ days:
       - time: "4:00-4:50"
         type: "talk"
         speaker: "Colloquium: David Gay"
-        title: "Towards "generators" and "relations" for the smooth mapping class group of the 4-ball"
+        title: "Towards 'generators' and 'relations' for the smooth mapping class group of the 4-ball"
 
       - time: "5:00-6:00"
         type: "lightning"
@@ -170,7 +170,7 @@ invited_abstracts:
       TBA
       
   - speaker: "David Gay"
-    title: "Towards "generators" and "relations" for the smooth mapping class group of the 4-ball"
+    title: "Towards 'generators' and 'relations' for the smooth mapping class group of the 4-ball"
     abstract: |
       This is a report on joint work with David Gabai and Daniel Hartman, describing partial progress towards giving a 
       presentation for the group of self-diffeomorphisms of the 4-dimensional ball which fix the boundary 3-sphere pointwise 
@@ -179,7 +179,7 @@ invited_abstracts:
       problem with 4 variables and discover that you can solve it with a really clever change of coordinates (diffeomorphism). 
       Can you smoothly deform (isotope) your new coordinates to the standard coordinates and understand your solution that way? 
       Our results are based on an in-depth analysis of generic 2-parameter families of functions from [0,1]xB^4 to [0,1], in the 
-      spirit of Cerf, Hatcher and Wagoner, and Igusa. The words "generators" and "relations" are in quotes in the title 
+      spirit of Cerf, Hatcher and Wagoner, and Igusa. The words 'generators' and 'relations' are in quotes in the title 
       because the generators and relations we describe are themselves fairly mysterious, having to do with the fundamental groups 
       of spaces of embeddings of 2-spheres in 4-manifolds.      
       
