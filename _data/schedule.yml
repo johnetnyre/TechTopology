@@ -110,9 +110,6 @@ lightning_sessions:
       - speaker: "Krishnendu Kar"
         title: "The odd Khovanov spectrum of split torus links"  
 
-      - speaker: "Allison Tsypin"
-        title: "Exotic knot traces and the epsilon-invariant"  
-
       - speaker: "Noam Rabinovitz, Vakul	Raghavan, and Monica Sing"
         title: "On the Tri-plane Crossing Number of Knotted Surfaces"  
 
@@ -131,11 +128,17 @@ lightning_sessions:
       - speaker: "Judson Kuhrman"
         title: "Miyazawa’s Invariant and Seifert Solids"
 
+      - speaker: "Oscar Arevalo"
+        title: "Symplectic Caps for Brieskorn Spheres"    
+
   - title: "Lightning talk session 2"
     day: "Saturday"
     date: "December 12, 2026"
     time: "12:30-1:30"
     talks:
+      - speaker: "Allison Tsypin"
+        title: "Exotic knot traces and the epsilon-invariant"  
+        
       - speaker: "Gary Dunkerley"
         title: "The upsilon invariant and generalized Batson surfaces"
         
@@ -156,9 +159,6 @@ lightning_sessions:
 
       - speaker: "Riccardo Pedrotti"
         title: "Finding sections of a Lefschetz fibration"
-           
-      - speaker: "Oscar Arevalo"
-        title: "Symplectic Caps for Brieskorn Spheres"  
 
       - speaker: "Bryce Thomson"
         title: "Lagrangian filling prime decomposition theorem"
