@@ -70,7 +70,7 @@ days:
       - time: "4:10-5:00"
         type: "talk"
         speaker: "Eduardo Fernández Fuertes"
-        title: "TBA"
+        title: "Rigid overtwisted structures in dimension 3"
         
       - time: "6:00"
         type: "meal"
@@ -165,9 +165,17 @@ lightning_sessions:
 
 invited_abstracts:
   - speaker: "Eduardo Fernández Fuertes"
-    title: "TBA"
+    title: "Rigid overtwisted structures in dimension 3"
     abstract: |
-      TBA
+      In his seminal 1989 paper, Eliashberg introduced the disjoint classes of overtwisted and tight contact structures and 
+      proved a flexibility result for overtwisted contact structures: on a closed 3-manifold, their classification up to isotopy 
+      coincides with their classification up to homotopy through plane fields. Since then, the existence and classification of 
+      tight contact structures have been central problems in contact topology. 
+
+      The situation for contactomorphisms (diffeomorphisms that preserve the contact structure) is quite different: for overtwisted 
+      contact manifolds, the classification of contactomorphisms up to isotopy through contactomorphisms is a highly non-trivial 
+      problem that could exhibit some rigidity. In the talk, I will discuss an ongoing collaboration with John Etnyre and Gordana 
+      Matić that relates this rigidity to the existence of tight contact structures. 
       
   - speaker: "David Gay"
     title: "Towards 'generators' and 'relations' for the smooth mapping class group of the 4-ball"
