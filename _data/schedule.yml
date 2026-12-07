@@ -70,7 +70,7 @@ days:
       - time: "4:10-5:00"
         type: "talk"
         speaker: "Eduardo Fernández Fuertes"
-        title: "Rigid overtwisted structures in dimension 3"
+        title: "Rigid overtwisted contact structures in dimension 3"
         
       - time: "6:00"
         type: "meal"
@@ -165,7 +165,7 @@ lightning_sessions:
 
 invited_abstracts:
   - speaker: "Eduardo Fernández Fuertes"
-    title: "Rigid overtwisted structures in dimension 3"
+    title: "Rigid overtwisted contact structures in dimension 3"
     abstract: |
       In his seminal 1989 paper, Eliashberg introduced the disjoint classes of overtwisted and tight contact structures and 
       proved a flexibility result for overtwisted contact structures: on a closed 3-manifold, their classification up to isotopy 
