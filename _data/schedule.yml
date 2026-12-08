@@ -31,18 +31,18 @@ days:
         title: "Bagels and light refreshments"
         
       - time: "9:30-10:20"
-        type: "A knotted projective plane that can't be reduced"
+        type: "talk"
         speaker: "Mark Hughes"
-        title: "TBA"
+        title: "A knotted projective plane that can't be reduced"
 
       - time: "10:20-11:00"
         type: "break"
         title: "Coffee break"
 
       - time: "11:00-11:50"
-        type: "Skein lasagna invariants from variants of Khovanov homology"
+        type: "talk"
         speaker: "Ian Sullivan"
-        title: "TBA"
+        title: "Skein lasagna invariants from variants of Khovanov homology"
 
       - time: "11:50-12:30"
         type: "meal"
@@ -87,7 +87,7 @@ days:
       - time: "9:30-10:20"
         type: "talk"
         speaker: "Adam Levine"
-        title: "TBA"
+        title: "Knot Floer homology, bordered Floer homology, surgery modules, and immersed curves"
 
       - time: "10:20-11:00"
         type: "break"
@@ -96,7 +96,7 @@ days:
       - time: "11:00-11:50"
         type: "talk"
         speaker: "Luya Wang"
-        title: "TBA"
+        title: "Complements of submanifolds in 4-dimensional Weinstein domains"
 
 lightning_sessions:
   - title: "Lightning talk session 1"
