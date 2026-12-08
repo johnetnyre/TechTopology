@@ -31,7 +31,7 @@ days:
         title: "Bagels and light refreshments"
         
       - time: "9:30-10:20"
-        type: "talk"
+        type: "A knotted projective plane that can't be reduced"
         speaker: "Mark Hughes"
         title: "TBA"
 
@@ -40,7 +40,7 @@ days:
         title: "Coffee break"
 
       - time: "11:00-11:50"
-        type: "talk"
+        type: "Skein lasagna invariants from variants of Khovanov homology"
         speaker: "Ian Sullivan"
         title: "TBA"
 
@@ -216,9 +216,16 @@ invited_abstracts:
       in terms of immersed curves. This is joint work with Ian Zemke and Jonathan Hanselman.      
 
   - speaker: "Ian Sullivan"
-    title: "TBA"
+    title: "Skein lasagna invariants from variants of Khovanov homology"
     abstract: |
-      TBA
+      In the last few years, Khovanov skein lasagna modules have attracted interest as tools for studying exotic phenomena 
+      in dimension 4. However, skein lasagna modules may also be defined for other link homology theories. In this talk, 
+      we will discuss two variations of the Morrison-Walker-Wedrich construction. The first, called the 1-dimensional inputs 
+      skein lasagna module (informally, a "tortellini module"), offers potential workarounds for computational challenges 
+      faced by the usual Khovanov skein lasagna module. This alternative construction admits a 4-dimensional 2-handle 
+      attachment formula in the style of Manolescu-Neithalath. The second is an invariant constructed from Bar-Natan 
+      homology, which can be used to study the stabilization distance of surfaces in 4-manifolds. This is joint work with 
+      Imogen Montague, Qiuyu Ren, Michael Willis, Paul Wedrich, and Melissa Zhang.
       
   - speaker: "Luya Wang"
     title: "Complements of submanifolds in 4-dimensional Weinstein domains"
