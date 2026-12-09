@@ -61,7 +61,7 @@ days:
       - time: "2:00-2:50"
         type: "talk"
         speaker: "Isabella Khan"
-        title: "TBA"
+        title: "Link lattice homology and the Z-hat invariant"
 
       - time: "2:50-4:10"
         type: "break"
@@ -202,9 +202,13 @@ invited_abstracts:
       the main ideas of the proof. This is joint work with Seungwon Kim, Maggie Miller, and Gheehyun Nahm.          
 
   - speaker: "Isabella Kahn"
-    title: "TBA"
+    title: "Link lattice homology and the Z-hat invariant"
     abstract: |
-      TBA
+      Lattice and knot lattice homology have provided means by which to connect Floer theory with the quantum Z-hat invariants 
+      for closed 3-manifolds and knot-complements. In this talk, we discuss an extension of the Z-hat invariant to link 
+      complements. We use the Link Lattice homology of Borodzik-Liu-Zemke and Gorsky-Nemethi to define a link version of the 
+      Gukov-Manolescu knot-invariant, which restricts to the Gukov-Manolescu invariant for 1-component links and is conjecturally 
+      related to the Z-hat invariant for closed 3-manifolds. This is joint work with Louisa Liles.
       
   - speaker: "Adam Levine"
     title: "Knot Floer homology, bordered Floer homology, surgery modules, and immersed curves"
