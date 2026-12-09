@@ -1,3 +1,6 @@
+- name: "Bahar Acu"
+  institution: "baharacu@gmail.com"
+
 - name: "Raman Aliakseyeu"
   institution: "Georgia Tech"
 
@@ -9,6 +12,9 @@
 
 - name: "Oscar Arevalo"
   institution: "University of Virginia"
+
+- name: "Ashwin Ayilliath Kutteri"
+  institution: "ashwin-ayilliathkutteri@uiowa.edu"
 
 - name: "Rakhal Chandran Baburam"
   institution: "Michigan State University"
@@ -24,6 +30,9 @@
 
 - name: "Fraser Binns"
   institution: "University of Georgia"
+
+- name: "Chris Boehlert"
+  institution: "christopherboehlert@montana.edu"
 
 - name: "Joseph Breen"
   institution: "University of Alabama"
@@ -48,6 +57,9 @@
 
 - name: "Gary Dunkerley"
   institution: "University of Georgia"
+
+- name: "William Easton"
+  institution: "weaston.gr@dartmouth.edu"
 
 - name: "Matthew Elpers"
   institution: "North Caronlina State University"
@@ -76,8 +88,17 @@
 - name: "Annika  Kim"
   institution: "Georgia Tech"
 
+- name: "Austin Konkel"
+  institution: "austin.konkel@stonybrook.edu"
+
+- name: "Sergei Kopylov"
+  institution: "skopylov@iu.edu"
+
 - name: "Judson Kuhrman"
   institution: "Stanford"
+
+- name: "Hongrui Li"
+  institution: "hongrli@uiowa.edu"
 
 - name: "Tye Lidman"
   institution: "North Carolina State University"
@@ -96,6 +117,9 @@
 
 - name: "Gordana Matic"
   institution: "The University of Georgia"
+
+- name: "Sydney Mayer"
+  institution: "Sydney.mayer@vanderbilt.edu"
 
 - name: "Friedrich Christian Dominik Melder"
   institution: "University of Vienna (at IAS)"
