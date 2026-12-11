@@ -115,9 +115,6 @@ lightning_sessions:
 
       - speaker: "Fraser Binns"
         title: "Conway Tangle Detection"
-        
-      - speaker: "Adithyan Pandikkadan"
-        title: "Transverse Invariants in Cyclic Branched Covers"
 
       - speaker: "Michele Capovilla-Searle"
         title: "The fractional Dehn twist coefficient of 4-braids"
@@ -130,7 +127,10 @@ lightning_sessions:
 
       - speaker: "Oscar Arevalo"
         title: "Symplectic Caps for Brieskorn Spheres"    
-
+        
+      - speaker: "Adithyan Pandikkadan"
+        title: "Transverse Invariants in Cyclic Branched Covers"
+        
   - title: "Lightning talk session 2"
     day: "Saturday"
     date: "December 12, 2026"
