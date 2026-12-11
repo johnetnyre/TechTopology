@@ -125,8 +125,8 @@ lightning_sessions:
       - speaker: "Nico Fontova"
         title: "Chromatic Graph Homology"
 
-      - speaker: "Judson Kuhrman"
-        title: "Miyazawa’s Invariant and Seifert Solids"
+      - speaker: "Gary Dunkerley"
+        title: "The upsilon invariant and generalized Batson surfaces"    
 
       - speaker: "Oscar Arevalo"
         title: "Symplectic Caps for Brieskorn Spheres"    
@@ -138,9 +138,9 @@ lightning_sessions:
     talks:
       - speaker: "Allison Tsypin"
         title: "Exotic knot traces and the epsilon-invariant"  
-        
-      - speaker: "Gary Dunkerley"
-        title: "The upsilon invariant and generalized Batson surfaces"
+
+      - speaker: "Judson Kuhrman"
+        title: "Miyazawa’s Invariant and Seifert Solids"  
         
       - speaker: "Yangxiao Luo"
         title: "A categorification of oriented Thompson's group"
