@@ -324,3 +324,34 @@ code { padding: .1rem .3rem; border-radius: .25rem; background: #edf0f3; color: 
   padding-top: 0.55rem;
   padding-bottom: 0.55rem;
 }
+
+/* Homepage conference photograph */
+
+.conference-photo {
+  margin: 2rem 0;
+}
+
+.conference-photo figure {
+  margin: 0;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 0.85rem;
+  box-shadow: 0 0.5rem 1.5rem rgba(5, 30, 57, 0.1);
+}
+
+.conference-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 42rem;
+  object-fit: cover;
+}
+
+.conference-photo figcaption {
+  padding: 0.65rem 1rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-align: center;
+  background: #fff;
+}
