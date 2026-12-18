@@ -62,6 +62,33 @@
     </ul>
 
   </section>
+
+{% if conference.conference_photo_enabled and conference.conference_photo %}
+
+<section class="conference-photo"
+         aria-labelledby="conference-photo-heading">
+
+  <h2 id="conference-photo-heading" class="visually-hidden">
+    Conference photograph
+  </h2>
+
+  <figure>
+    <img
+      src="{{ url(conference.conference_photo) }}"
+      alt="{{ conference.conference_photo_alt }}"
+      loading="eager"
+      decoding="async">
+
+    {% if conference.conference_photo_caption %}
+    <figcaption>
+      {{ conference.conference_photo_caption }}
+    </figcaption>
+    {% endif %}
+  </figure>
+
+</section>
+
+{% endif %}
   
   <section class="content-panel deadline-callout"
            aria-labelledby="deadlines-heading">
