@@ -43,3 +43,8 @@ navigation:
     url: /previous-conferences/
   - label: Contact
     url: /contact/
+
+conference_photo_enabled: true
+conference_photo: "/assets/images/tech-topology-2026.jpg"
+conference_photo_alt: "Participants at the 2026 Tech Topology Conference at Georgia Tech"
+conference_photo_caption: "Tech Topology 2026"    
