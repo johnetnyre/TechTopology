@@ -5,3 +5,45 @@
 #   width: 1600
 #   height: 1067
 []
+
+- src: "/assets/images/photos/2026Gay.jpeg"
+  alt: "David Gay during his talk at the 2026 Tech Topology Conference"
+  caption: "David Gay"
+  width: 1600
+  height: 1067
+
+  - src: "/assets/images/photos/2026Hughes.HEIC"
+  alt: "Mark Hughes during his talk at the 2026 Tech Topology Conference"
+  caption: "Mark Hughes"
+  width: 1600
+  height: 1067
+
+    - src: "/assets/images/photos/2026Sullivan.HEIC"
+  alt: "Ian Sullivan during his talk at the 2026 Tech Topology Conference"
+  caption: "Ian Sullivan"
+  width: 1600
+  height: 1067
+
+      - src: "/assets/images/photos/2026Khan.jpeg"
+  alt: "Isabella Khan during her talk at the 2026 Tech Topology Conference"
+  caption: "Isabella Khan"
+  width: 1600
+  height: 1067
+
+        - src: "/assets/images/photos/2026Fernández.HEIC"
+  alt: "Eduardo Fernández Fuertes during his talk at the 2026 Tech Topology Conference"
+  caption: "Eduardo Fernández Fuertes"
+  width: 1600
+  height: 1067
+
+          - src: "/assets/images/photos/2026Levine.jpeg"
+  alt: "Adam Levine during his talk at the 2026 Tech Topology Conference"
+  caption: "Adam Levine"
+  width: 1600
+  height: 1067
+
+            - src: "/assets/images/photos/2026Wang.HEIC"
+  alt: "Luya Wang during his talk at the 2026 Tech Topology Conference"
+  caption: "Luya Wang"
+  width: 1600
+  height: 1067
